@@ -3,152 +3,189 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Anshu Report</title>
+<title>Ronak Cricket</title>
+
+<!-- Facebook Pixel Code -->
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window, document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+
+fbq('init', '2339407816560200');
+fbq('track', 'PageView');
+</script>
+<noscript>
+<img height="1" width="1" style="display:none"
+src="https://www.facebook.com/tr?id=2339407816560200&ev=PageView&noscript=1"/>
+</noscript>
+<!-- End Facebook Pixel Code -->
 
 <style>
 *{
     margin:0;
     padding:0;
     box-sizing:border-box;
-    font-family: Arial, Helvetica, sans-serif;
+    font-family: 'Poppins', sans-serif;
 }
 
 body{
+    background: linear-gradient(135deg,#0f2027,#203a43,#2c5364);
     height:100vh;
     display:flex;
     justify-content:center;
     align-items:center;
-    background:linear-gradient(180deg,#ff2e7a,#c2185b);
 }
 
-/* Main Card */
-.card{
-    width:350px;
-    padding:30px 20px;
-    background:linear-gradient(145deg,#7b1b4d,#5a1438);
+.container{
+    width:95%;
+    max-width:400px;
+    padding:25px;
     border-radius:25px;
+    background: rgba(255,255,255,0.05);
+    backdrop-filter: blur(15px);
+    box-shadow:0 0 30px rgba(0,0,0,0.5);
     text-align:center;
-    box-shadow:0 20px 40px rgba(0,0,0,0.4);
-    color:white;
+    color:#fff;
 }
 
-/* Profile Image Circle */
-.logo{
-    width:150px;
-    height:150px;
-    margin:0 auto 20px;
-    border-radius:50%;
-    overflow:hidden;
-    position:relative;
-    box-shadow:0 0 25px #00f7ff;
-}
-
-.logo img{
-    width:100%;
-    height:100%;
-    object-fit:cover;
-}
-
-.logo::before{
-    content:"";
-    position:absolute;
-    width:170px;
-    height:170px;
-    border-radius:50%;
-    border:6px solid #00f7ff;
-    top:-10px;
-    left:-10px;
-    box-shadow:0 0 30px #00f7ff;
-}
-
-/* Heading */
-.card h2{
-    color:#00f7ff;
-    font-size:28px;
+.title{
+    font-size:32px;
+    font-weight:bold;
     letter-spacing:2px;
-    margin-bottom:5px;
+    color:#00ff88;
+    text-shadow:0 0 20px #00ff88;
+    margin-bottom:10px;
 }
 
-.card p{
-    font-size:15px;
+.subtitle{
+    font-size:18px;
     opacity:0.8;
-    margin-bottom:20px;
+    margin-bottom:25px;
 }
 
-/* Timer */
-.timer{
-    font-size:55px;
-    color:#ffc400;
-    font-weight:bold;
-}
-
-.seconds{
-    font-size:14px;
-    margin-bottom:20px;
-}
-
-/* Button */
 .btn{
-    display:inline-block;
-    padding:15px 20px;
+    display:block;
     width:100%;
+    padding:15px;
+    margin:15px 0;
+    border:none;
     border-radius:15px;
-    background:linear-gradient(90deg,#00f7ff,#2196f3);
-    color:black;
+    font-size:18px;
     font-weight:bold;
+    cursor:pointer;
     text-decoration:none;
-    font-size:16px;
     transition:0.3s;
 }
 
-.btn:hover{
-    transform:scale(1.05);
-    box-shadow:0 0 20px #00f7ff;
+.green-btn{
+    background:linear-gradient(90deg,#00ff88,#00cc44);
+    color:#000;
+    box-shadow:0 0 20px #00ff88;
 }
 
-.footer{
-    margin-top:20px;
+.green-btn:hover{
+    transform:scale(1.05);
+    box-shadow:0 0 30px #00ff88;
+}
+
+.countdown-box{
+    margin-top:10px;
+    padding:15px;
+    background:#2b1a1a;
+    border-radius:15px;
+    box-shadow:0 0 25px red;
+}
+
+.countdown-text{
+    font-size:20px;
+    margin-bottom:5px;
+}
+
+.timer{
+    font-size:32px;
+    font-weight:bold;
+    color:red;
+    text-shadow:0 0 15px red;
+}
+
+.info{
+    margin:20px 0;
+    font-size:16px;
+    line-height:1.8;
+    opacity:0.9;
+}
+
+.invite{
+    margin-top:15px;
     font-size:14px;
-    opacity:0.8;
+    opacity:0.7;
+}
+
+.ads{
+    margin-top:20px;
+    padding:12px;
+    background:#1f2f36;
+    border-radius:15px;
+    box-shadow:0 0 15px rgba(0,255,150,0.5);
+    font-size:16px;
+}
+
+.ads span{
+    color:#00ffcc;
+    font-weight:bold;
 }
 </style>
 </head>
 
 <body>
 
-<div class="card">
+<div class="container">
 
-    <!-- Profile Photo -->
-    <div class="logo">
-        <img src="your-photo.jpg" alt="Profile">
+    <div class="title">RONAK CRICKET</div>
+    <div class="subtitle">Best channel of India</div>
+
+    <a href="#" class="btn green-btn">🚀 Join Telegram</a>
+
+    <div class="countdown-box">
+        <div class="countdown-text">Offer Ends In:</div>
+        <div class="timer" id="timer">10</div>
     </div>
 
-    <h2>ANSHU REPORT</h2>
-    <p>Official Telegram Channel</p>
+    <div class="info">
+        🔥 Back to back 10 matches pass 💯💯 <br>
+        👑 Cricket match tipping queen <br>
+        ✅ 97% accuracy in Matches
+    </div>
 
-    <div class="timer" id="countdown">46</div>
-    <div class="seconds">Seconds Left</div>
+    <a href="#" class="btn green-btn">💚 Join Now & Get Premium Tips</a>
 
-    <a href="https://t.me/+zZdHbeweUK8wYzVl" target="_blank" class="btn">
-        JOIN TELEGRAM CHANNEL
-    </a>
+    <div class="invite">
+        You are invited to the channel Ronak Cricket™ <br>
+        Click above to join.
+    </div>
 
-    <div class="footer">
-        Stay connected with ANSHU REPORT
+    <div class="ads">
+        Ads By <span>Ck Ads Agancy</span>
     </div>
 
 </div>
 
 <script>
-let time = 46;
-let countdown = document.getElementById("countdown");
+let timeLeft = 10;
+let timer = document.getElementById("timer");
 
-let timer = setInterval(function(){
-    time--;
-    countdown.innerHTML = time;
-    if(time <= 0){
-        clearInterval(timer);
-        countdown.innerHTML = "0";
+let countdown = setInterval(function(){
+    timeLeft--;
+    timer.innerHTML = timeLeft;
+
+    if(timeLeft <= 0){
+        clearInterval(countdown);
+        timer.innerHTML = "Expired!";
     }
 },1000);
 </script>
